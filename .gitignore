@@ -1,0 +1,20 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Log dan dependensi lokal
+*.log
+node_modules/
+
+# Paket rilis dan hasil export font (unduhan tool, bukan sumber)
+gambar-jadi-font-github-*.zip
+*.otf
+*.ttf
+*.woff
+*.woff2
